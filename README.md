@@ -2,11 +2,11 @@
 
 ## 🚀 Site Implantado
 
-**URL Permanente:** https://uwaxrkxx.manus.space
+**URL Temporário:** https://joaobosco25.github.io/VIGIVAGAS/
 
 ## Descrição do Projeto
 
-O Portal do Vigilante é uma aplicação web completa desenvolvida para conectar profissionais de segurança (vigilantes) com empresas que possuem vagas disponíveis. O sistema permite o cadastro detalhado de vigilantes, armazenamento seguro dos dados e visualização organizada das informações através de uma área administrativa protegida.
+A VigiVagas é uma aplicação web em desenvolvimento, para conectar, específicamente, profissionais de segurança (vigilantes) com empresas que possuem vagas disponíveis. O sistema permite o cadastro detalhado de vigilantes, armazenamento seguro dos dados e visualização organizada das informações através de uma área administrativa protegida.
 
 ## ✨ Características Principais
 
@@ -19,10 +19,11 @@ O Portal do Vigilante é uma aplicação web completa desenvolvida para conectar
 ### 🔐 Sistema de Login Administrativo
 - **Acesso restrito** aos dados cadastrados
 - **Credenciais de demonstração:**
-  - E-mail: `admin@portalvigilante.com`
-  - Senha: `admin123`
+  - E-mail:
+  - Senha:
+- Tanto e-mail, quanto a senha, podem ser utilizados apenas pelo programador ou pelo diretor.
 - Interface administrativa profissional
-- Logout seguro com limpeza de sessão
+- PLUS: Logout seguro com limpeza de sessão
 
 ### 📋 Formulário Multi-Etapas Completo
 - **Etapa 1 - Dados Pessoais**: Nome, E-mail, Telefone, CPF, Data de Nascimento, Sexo, Altura, Endereço
@@ -109,7 +110,7 @@ vigilante-website/
 ## 🔑 Como Usar
 
 ### 1. Acessando o Site
-Visite: **https://uwaxrkxx.manus.space**
+Visite: https://joaobosco25.github.io/VIGIVAGAS/
 
 ### 2. Navegação
 - Use o menu superior para navegar entre seções
@@ -128,7 +129,7 @@ Visite: **https://uwaxrkxx.manus.space**
 ### 4. Acesso Administrativo
 1. Clique em "Dados" no menu
 2. Faça login com as credenciais:
-   - **E-mail**: `admin@portalvigilante.com`
+   - **E-mail**: `admin@vigivagas.com`
    - **Senha**: `admin123`
 3. Visualize todos os vigilantes cadastrados
 4. Use filtros e busca para encontrar perfis específicos
@@ -219,25 +220,22 @@ Para adicionar campos ao formulário:
 ## 🚀 Deploy e Hospedagem
 
 ### Hospedagem Atual
-- **URL**: https://uwaxrkxx.manus.space
-- **Tipo**: Hospedagem estática permanente
+- **URL**: https://joaobosco25.github.io/VIGIVAGAS/
+- **Tipo**: Hospedagem estática temporária
 - **Uptime**: 24/7 disponível
 
-### Alternativas de Hospedagem
-- **GitHub Pages**: Gratuito para repositórios públicos
-- **Netlify**: Deploy automático via Git
-- **Vercel**: Hospedagem estática gratuita
+### Próxima Hospedagem
 - **Servidor próprio**: Qualquer servidor web
 
 ## 📞 Suporte e Contato
 
 ### Credenciais de Demonstração
-- **E-mail Admin**: admin@portalvigilante.com
+- **E-mail Admin**: admin@vigivagas.com
 - **Senha Admin**: admin123
 
 ### Informações de Contato (Demonstração)
 - **Telefone**: (11) 9999-9999
-- **E-mail**: contato@portalvigilante.com.br
+- **E-mail**: contato@vigivagas.com.br
 - **Endereço**: São Paulo, SP
 
 ## 📄 Licença
@@ -270,7 +268,7 @@ Este projeto foi desenvolvido como uma solução personalizada para o cadastro d
    - Download de currículos
    - Logout seguro
 
-### 🌟 Características Técnicas
+### 🌟 Características Técnicas Atuais
 - **100% Frontend**: Compatível com hospedagem estática
 - **Sem dependências externas**: Funciona offline após carregamento
 - **Responsivo**: Adaptável a todos os dispositivos
