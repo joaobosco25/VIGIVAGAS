@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal do Vigilante - Cadastro Profissional</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>VigiVagas</span>
+                </div>
+                <div class="nav-menu">
+                    <a href="#home" class="nav-link">Início</a>
+                    <a href="#cadastro" class="nav-link">Cadastro</a>
+                    <a href="#dados" class="nav-link">Dados</a>
+                    <a href="#contato" class="nav-link">Contato</a>
+                </div>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <br>
+                    <br>
+                    <span class="highlight">Conectando</span> Vigilantes
+                    <br>às Melhores <span class="highlight">Oportunidades</span>
+                </h1>
+                <p class="hero-description">
+                    Plataforma profissional para cadastro de vigilantes qualificados. 
+                    Conecte-se com empresas que valorizam sua experiência e dedicação à segurança.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#cadastro" class="btn btn-primary">
+                        <i class="fas fa-user-plus"></i>
+                        Cadastrar-se
+                    </a>
+                    <a href="#dados" class="btn btn-secondary">
+                        <i class="fas fa-database"></i>
+                        Ver Cadastros
+                    </a>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Seguro e Confiável</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Por que escolher nosso portal?</h2>
+                <p>Tecnologia avançada para conectar profissionais de segurança</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3>Segurança Total</h3>
+                    <p>Seus dados são protegidos com criptografia de ponta e armazenamento seguro.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Conexão Direta</h3>
+                    <p>Conecte-se diretamente com empresas que procuram profissionais qualificados.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cadastro Section -->
+    <section id="cadastro" class="cadastro-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Cadastro Profissional</h2>
+                <p>Preencha seus dados para se conectar com as melhores oportunidades</p>
+            </div>
+            
+            <div class="form-container">
+                <form id="vigilanteForm" class="cadastro-form">
+                    <div class="form-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill"></div>
+                        </div>
+                        <div class="progress-steps">
+                            <div class="step active">1</div>
+                            <div class="step">2</div>
+                            <div class="step">3</div>
+                        </div>
+                    </div>
+
+                    <!-- Etapa 1: Dados Pessoais -->
+                    <div class="form-step active" data-step="1">
+                        <h3><i class="fas fa-user"></i> Dados Pessoais</h3>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="nomeCompleto">Nome Completo *</label>
+                                <input type="text" id="nomeCompleto" name="nomeCompleto" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">E-mail *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="telefone">Telefone *</label>
+                                <input type="tel" id="telefone" name="telefone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="cpf">CPF *</label>
+                                <input type="text" id="cpf" name="cpf" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="dataNascimento">Data de Nascimento *</label>
+                                <input type="date" id="dataNascimento" name="dataNascimento" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="sexo">Sexo *</label>
+                                <select id="sexo" name="sexo" required>
+                                    <option value="">Selecione</option>
+                                    <option value="masculino">Masculino</option>
+                                    <option value="feminino">Feminino</option>
+                                    <option value="outro">Outro</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="altura">Altura (cm) *</label>
+                                <input type="number" id="altura" name="altura" min="140" max="220" required>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="endereco">Endereço Completo *</label>
+                                <textarea id="endereco" name="endereco" rows="3" required></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Etapa 2: Dados Profissionais -->
+                    <div class="form-step" data-step="2">
+                        <h3><i class="fas fa-briefcase"></i> Dados Profissionais</h3>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="formacao">Formação *</label>
+                                <select id="formacao" name="formacao" required>
+                                    <option value="">Selecione</option>
+                                    <option value="ensino-fundamental">Ensino Fundamental</option>
+                                    <option value="ensino-medio">Ensino Médio</option>
+                                    <option value="ensino-superior">Ensino Superior</option>
+                                    <option value="pos-graduacao">Pós-graduação</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="dataReciclagem">Data da Última Reciclagem *</label>
+                                <input type="date" id="dataReciclagem" name="dataReciclagem" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="experiencia">Tempo de Experiência</label>
+                                <select id="experiencia" name="experiencia">
+                                    <option value="">Selecione</option>
+                                    <option value="sem-experiencia">Sem experiência</option>
+                                    <option value="1-2-anos">1 a 2 anos</option>
+                                    <option value="3-5-anos">3 a 5 anos</option>
+                                    <option value="6-10-anos">6 a 10 anos</option>
+                                    <option value="mais-10-anos">Mais de 10 anos</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="empresaAnterior">Empresa Anterior</label>
+                                <input type="text" id="empresaAnterior" name="empresaAnterior" placeholder="Nome da última empresa onde trabalhou">
+                            </div>
+                            <div class="form-group">
+                                <label for="disponibilidade">Disponibilidade *</label>
+                                <select id="disponibilidade" name="disponibilidade" required>
+                                    <option value="">Selecione</option>
+                                    <option value="diurno">Diurno</option>
+                                    <option value="noturno">Noturno</option>
+                                    <option value="ambos">Ambos os turnos</option>
+                                    <option value="fins-semana">Fins de semana</option>
+                                    <option value="integral">Integral</option>
+                                </select>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="curriculo">Anexar Currículo (PDF)</label>
+                                <div class="file-upload-container">
+                                    <input type="file" id="curriculo" name="curriculo" accept=".pdf" class="file-input">
+                                    <label for="curriculo" class="file-upload-label">
+                                        <i class="fas fa-cloud-upload-alt"></i>
+                                        <span class="file-upload-text">Clique para selecionar o arquivo PDF</span>
+                                    </label>
+                                    <div class="file-upload-info" style="display: none;">
+                                        <i class="fas fa-file-pdf"></i>
+                                        <span class="file-name"></span>
+                                        <button type="button" class="remove-file">
+                                            <i class="fas fa-times"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="observacoes">Observações Adicionais</label>
+                                <textarea id="observacoes" name="observacoes" rows="4" placeholder="Cursos adicionais, certificações, experiências específicas..."></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Etapa 3: Confirmação -->
+                    <div class="form-step" data-step="3">
+                        <h3><i class="fas fa-check-circle"></i> Confirmação dos Dados</h3>
+                        <div class="confirmation-content">
+                            <div class="confirmation-message">
+                                <i class="fas fa-info-circle"></i>
+                                <p>Revise seus dados antes de finalizar o cadastro. Certifique-se de que todas as informações estão corretas.</p>
+                            </div>
+                            <div id="dadosConfirmacao" class="dados-resumo"></div>
+                        </div>
+                    </div>
+
+                    <div class="form-navigation">
+                        <button type="button" id="btnAnterior" class="btn btn-secondary" style="display: none;">
+                            <i class="fas fa-arrow-left"></i>
+                            Anterior
+                        </button>
+                        <button type="button" id="btnProximo" class="btn btn-primary">
+                            Próximo
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                        <button type="submit" id="btnSubmit" class="btn btn-success" style="display: none;">
+                            <i class="fas fa-save"></i>
+                            Finalizar Cadastro
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dados Section -->
+    <section id="dados" class="dados-section">
+        <div class="container">
+            <!-- Login Administrativo -->
+            <div id="loginSection" class="login-section">
+                <div class="login-container">
+                    <div class="login-header">
+                        <i class="fas fa-shield-alt"></i>
+                        <h2>Acesso Administrativo</h2>
+                        <p>Faça login para visualizar os vigilantes cadastrados</p>
+                    </div>
+                    <form id="loginForm" class="login-form">
+                        <div class="form-group">
+                            <label for="loginEmail">E-mail do Administrador</label>
+                            <input type="email" id="loginEmail" name="loginEmail" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="loginPassword">Senha</label>
+                            <input type="password" id="loginPassword" name="loginPassword" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-login">
+                            <i class="fas fa-sign-in-alt"></i>
+                            Fazer Login
+                        </button>
+                    </form>
+                    <div class="login-demo-info">
+                        <p><strong>Dados de demonstração:</strong></p>
+                        <p>Maurício, por enquanto, o E-mail é: <strong>admin@portalvigilante.com</strong></p>
+                        <p>...e a Senha é: <strong>admin123</strong></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Área Administrativa (visível apenas após login) -->
+            <div id="adminSection" class="admin-section" style="display: none;">
+                <div class="admin-header">
+                    <div class="section-header">
+                        <h2>Vigilantes Cadastrados</h2>
+                        <p>Visualize todos os profissionais cadastrados na plataforma</p>
+                    </div>
+                    <div class="admin-controls">
+                        <span class="admin-welcome">Bem-vindo, Administrador!</span>
+                        <button id="btnLogout" class="btn btn-outline">
+                            <i class="fas fa-sign-out-alt"></i>
+                            Sair
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="dados-controls">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="searchInput" placeholder="Buscar por nome, formação, experiência...">
+                    </div>
+                    <div class="filter-controls">
+                        <select id="filtroFormacao">
+                            <option value="">Todas as formações</option>
+                            <option value="ensino-fundamental">Ensino Fundamental</option>
+                            <option value="ensino-medio">Ensino Médio</option>
+                            <option value="ensino-superior">Ensino Superior</option>
+                            <option value="pos-graduacao">Pós-graduação</option>
+                        </select>
+                        <select id="filtroDisponibilidade">
+                            <option value="">Todas as disponibilidades</option>
+                            <option value="diurno">Diurno</option>
+                            <option value="noturno">Noturno</option>
+                            <option value="ambos">Ambos os turnos</option>
+                            <option value="fins-semana">Fins de semana</option>
+                            <option value="integral">Integral</option>
+                        </select>
+                        <button id="btnExportar" class="btn btn-outline">
+                            <i class="fas fa-download"></i>
+                            Exportar
+                        </button>
+                    </div>
+                </div>
+
+                <div class="dados-container">
+                    <div id="dadosLista" class="dados-grid">
+                        <!-- Os dados serão inseridos aqui via JavaScript -->
+                    </div>
+                    <div id="emptyState" class="empty-state">
+                        <i class="fas fa-users"></i>
+                        <h3>Nenhum vigilante cadastrado</h3>
+                        <p>Seja o primeiro a se cadastrar em nossa plataforma!</p>
+                        <a href="#cadastro" class="btn btn-primary">Cadastrar-se</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Úteis</h4>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#cadastro">Cadastro</a></li>
+                        <li><a href="#dados">Dados</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i>(34)992921332</p>
+                        <p><i class="fas fa-envelope"></i> contato@vigivagas.com.br</p>
+                        <p><i class="fas fa-map-marker-alt"></i>Uberlândia - MG</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy;2025 VigiVagas. Todos os direitos reservados.</p>
+                <p>&copy;Desenvolvido por BoskoDev e Optimus</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Sucesso -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <i class="fas fa-check-circle"></i>
+                <h3>Cadastro Realizado com Sucesso!</h3>
+            </div>
+            <div class="modal-body">
+                <p>Seus dados foram salvos com sucesso. Em breve, empresas parceiras poderão visualizar seu perfil.</p>
+            </div>
+            <div class="modal-footer">
+                <button id="closeModal" class="btn btn-primary">Fechar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
