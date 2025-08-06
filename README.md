@@ -1,4 +1,4 @@
-# Portal do Vigilante - Sistema de Cadastro Profissional
+# VigiVagas - Sistema de Cadastro Profissional de Vigilantes
 
 ## 🚀 Site Implantado
 
